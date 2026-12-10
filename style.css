@@ -1,0 +1,645 @@
+/* =====================================
+   RAVITEJA - MODERN DARK PORTFOLIO
+   ===================================== */
+
+:root {
+    --bg: #0b1120;
+    --surface: #111c2e;
+    --surface-light: #17263c;
+    --accent: #4f91f7;
+    --accent-hover: #75aaff;
+    --text: #f4f7fc;
+    --muted: #a3afc2;
+    --border: #26364d;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    min-height: 76px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(11, 17, 32, 0.96);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.navbar nav a {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.25s;
+}
+
+.navbar nav a:hover {
+    color: var(--accent-hover);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid var(--border);
+    color: white;
+    padding: 7px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 50px;
+    background:
+        radial-gradient(
+            circle at 85% 30%,
+            rgba(55, 112, 190, 0.14),
+            transparent 35%
+        ),
+        var(--bg);
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.eyebrow,
+.section-label {
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 5vw, 64px);
+    line-height: 1.2;
+    letter-spacing: -2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero h2 {
+    font-size: 21px;
+    font-weight: 500;
+    color: #dce6f5;
+    margin-bottom: 18px;
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 580px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 21px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.primary-btn {
+    background: var(--accent);
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #3478df;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+.secondary-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent-hover);
+}
+
+
+/* PROFILE VISUAL */
+
+.hero-visual {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-placeholder {
+    width: 230px;
+    height: 230px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #1c3559, #122137);
+    border: 2px solid #426ca3;
+    box-shadow: 0 0 50px rgba(79, 145, 247, 0.14);
+}
+
+.profile-placeholder span {
+    color: #eaf2ff;
+    font-size: 100px;
+    font-weight: 700;
+}
+
+.hero-visual p {
+    margin-top: 24px;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 3px;
+}
+
+
+/* COMMON SECTION */
+
+.section {
+    padding: 85px 10%;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.section-heading p:not(.section-label) {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* ABOUT */
+
+#about {
+    background: #0e1829;
+}
+
+.about-card {
+    max-width: 850px;
+    padding: 32px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+}
+
+.about-card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+
+/* SKILLS */
+
+.skills-section {
+    background: var(--bg);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.skill-card {
+    min-height: 160px;
+    padding: 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    transition: 0.25s;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.skill-card:hover {
+    border-color: var(--accent);
+    background: var(--surface-light);
+    transform: translateY(-4px);
+}
+
+.skill-card span {
+    display: block;
+    color: var(--accent);
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.skill-card h3 {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+/* TECHNICAL SKILL LOGOS */
+
+.skill-logos {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-height: 48px;
+    margin-top: 8px;
+    margin-bottom: 13px;
+}
+
+.skill-logos i {
+    font-size: 38px;
+    line-height: 1;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.skill-card:hover .skill-logos i {
+    transform: translateY(-3px);
+}
+
+.skill-logos .fa-solid {
+    color: var(--accent-hover);
+}
+
+.skill-logos .firebase-icon {
+    color: #ffca28;
+}
+
+.skill-logos .github-icon {
+    color: white;
+}
+
+
+/* PROJECTS */
+
+#projects {
+    background: #0e1829;
+}
+
+.project-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.project-toolbar span {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--accent);
+    letter-spacing: 1px;
+}
+
+#projectSearch {
+    width: 250px;
+    padding: 11px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+#projectSearch:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+#projectSearch::placeholder {
+    color: #8290a5;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 19px;
+}
+
+.project-card {
+    padding: 23px;
+    min-height: 190px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: 0.25s;
+}
+
+.project-card:hover {
+    border-color: #477fca;
+    transform: translateY(-4px);
+    background: var(--surface-light);
+}
+
+.project-day {
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 13px;
+}
+
+.project-card h3 {
+    color: var(--text);
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.project-technology {
+    display: inline-block;
+    margin-top: 17px;
+    padding: 5px 9px;
+    background: #1d3453;
+    color: #a9cbff;
+    border-radius: 5px;
+    font-size: 10px;
+}
+
+.project-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 22px;
+}
+
+
+/* GITHUB */
+
+.github-section {
+    background: var(--bg);
+}
+
+.github-card {
+    padding: 38px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: linear-gradient(120deg, #14243b, #172b47);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.github-card h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.github-card p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+
+/* CONTACT */
+
+.contact-section {
+    background: #0e1829;
+}
+
+.contact-card {
+    max-width: 650px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 28px;
+}
+
+.contact-card p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+.contact-card strong {
+    color: var(--text);
+}
+
+.contact-card a {
+    color: var(--accent-hover);
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 30px 10%;
+    background: #080e19;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+footer h3 {
+    color: white;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+footer h3 span {
+    color: var(--accent);
+}
+
+footer p {
+    color: #8996aa;
+    font-size: 11px;
+    margin: 4px 0;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1050px) {
+
+    .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 800px) {
+
+    .navbar {
+        padding: 15px 6%;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    .navbar nav.active {
+        display: flex;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 75px 7%;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        margin-top: 25px;
+    }
+
+    .section {
+        padding: 65px 7%;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .github-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+
+@media (max-width: 550px) {
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero h2 {
+        font-size: 17px;
+    }
+
+    .profile-placeholder {
+        width: 180px;
+        height: 180px;
+    }
+
+    .profile-placeholder span {
+        font-size: 75px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #projectSearch {
+        width: 100%;
+    }
+
+    .github-card {
+        padding: 25px;
+    }
+
+}
